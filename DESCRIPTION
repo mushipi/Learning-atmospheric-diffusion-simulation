@@ -1,0 +1,52 @@
+Package: AtmosphericDispersionStudy
+Title: 環境アセスメント大気拡散シミュレーション学習プロジェクト
+Version: 1.0.0
+Authors@R: 
+    person("Claude", "AI", , "noreply@anthropic.com", role = c("aut", "cre"))
+Description: 
+    環境影響評価における大気拡散シミュレーションの実践的な学習プロジェクト。
+    ガウシアンプルームモデルを用いた廃棄物処理施設からの大気汚染物質拡散解析、
+    日本の環境基準に基づく評価手法、実務レベルの報告書作成技術を段階的に習得。
+    環境アセスメント実務者および学習者向けの包括的教材。
+License: MIT + file LICENSE
+URL: https://github.com/mushipi/Learning-atmospheric-diffusion-simulation
+BugReports: https://github.com/mushipi/Learning-atmospheric-diffusion-simulation/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.0
+Depends: 
+    R (>= 4.1.0)
+Imports:
+    dplyr,
+    tidyr,
+    lubridate,
+    readr,
+    stringr,
+    ggplot2,
+    plotly,
+    leaflet,
+    RColorBrewer,
+    viridis,
+    ncdf4,
+    pracma,
+    fields,
+    akima,
+    sf,
+    terra,
+    knitr,
+    rmarkdown,
+    DT,
+    here
+Suggests:
+    weatherData,
+    rnoaa,
+    mgcv,
+    mapview,
+    flexdashboard,
+    devtools,
+    usethis,
+    testthat,
+    assertthat,
+    gridExtra,
+    purrr
+Language: ja

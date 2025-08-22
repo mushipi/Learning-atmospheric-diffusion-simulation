@@ -1,0 +1,50 @@
+# R関連ファイル
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv関連（選択的）
+renv/library/
+renv/staging/
+renv/python/
+
+# 大容量データファイル
+data/raw/*.nc
+data/raw/*.grib
+data/meteorology/raw/*.csv
+*.zip
+*.tar.gz
+
+# 中間生成ファイル
+outputs/temp/
+outputs/cache/
+*.tmp
+*.log
+
+# システムファイル
+.DS_Store
+Thumbs.db
+.directory
+
+# IDE設定
+.vscode/
+.idea/
+
+# 個人設定・メモ
+personal_notes.md
+
+# パッケージ管理（renvが管理）
+packrat/
+.Rpackages
+
+# 一時ファイル
+*~
+\#*\#
+.\#*
+
+# OS生成ファイル
+*.swp
+*.swo
+.Trash-*
